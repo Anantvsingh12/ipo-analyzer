@@ -1,0 +1,9 @@
+{
+  "name": "IPO Lens — Indian IPO Analyzer",
+  "short_name": "IPO Lens",
+  "description": "Research Indian IPOs for listing gains.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f8f5",
+  "theme_color": "#176b4b"
+}
